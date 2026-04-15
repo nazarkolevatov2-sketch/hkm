@@ -1,0 +1,84 @@
+body {
+       margin: 0;
+       font-family: Arial, sans-serif;
+       background: linear-gradient(135deg, #0f172a, #1e3a8a);
+       color: white;
+       text-align: center;
+       overflow: hidden;
+       min-height: 100vh;
+     }
+     .container {
+       padding: 40px;
+     }
+
+     h1 {
+       opacity: 0.8;
+     }
+     .years {
+       font-size: 20px;
+       margin-bottom: 20px;
+       opacity: 0.6;
+     }
+     .age {
+       font-size: 120px;
+       font-weight: bold;
+       color: #38bdf8;
+       text-shadow: 0 0 30px #38bdf8;
+       transition: 0.5s;
+       animation: pulse 2s infinite;
+     }
+     @keyframes pulse {
+       0% {
+         transform: scale(1);
+       }
+       50% {
+         transform: scale(1.1);
+       }
+       100% {
+         transform: scale(1);
+       }
+     }
+
+     .countdown {
+       font-size: 28px;
+       margin-top: 20px;
+     }
+
+     .date {
+       margin-top: 10px;
+       font-size: 18px;
+       opacity: 0.7;
+     }
+
+     .slider {
+       margin-top: 40px;
+       height: 40px;
+     }
+
+     .slide {
+       display: none;
+       font-size: 26px;
+       opacity: 0;
+       transition: 0.5s;
+     }
+
+     .slide.active {
+       display: block;
+       opacity: 1;
+     }
+
+     /* конфетті */
+     .confetti {
+       position: fixed;
+       width: 10px;
+       height: 10px;
+       background: red;
+       top: -10px;
+       animation: fall linear infinite;
+     }
+
+     @keyframes fall {
+       to {
+         transform: translateY(100vh) rotate(360deg);
+       }
+     }
